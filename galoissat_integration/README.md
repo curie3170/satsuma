@@ -23,3 +23,18 @@ CUDA_VISIBLE_DEVICES=0,1,2,3 python3 run_one.py \
 ```
 
 The runner writes separate preprocessing, conversion, GPU, export and solver timing records. Baseline and Ours solve identical residual bytes. It generates guidance locally on the residual; do not inject HF hints generated for the pre-Satsuma formula. A tiny terminal residual bypasses GPU guidance. Large datasets, GPU tensors and binaries are not part of this Git repository. This tool does not submit cluster jobs.
+
+<!-- generated-par2-start -->
+## Performance (PAR-2 seconds)
+
+103 completed paired instances (60 SAT, 43 UNSAT), not the full planned 340. Solver-only time excludes Satsuma preprocessing and GPU preparation; cutoff 5000 seconds. The current frozen CSV does not have a complete unmapped result column, so that variant is not scored on these 103 pairs. Source: `results/satsuma_mapping340_progress_latest.csv` in the integration package.
+
+| Cohort | N | Method | Solved | Timeouts | PAR-2 (s) |
+|---|---:|---|---:|---:|---:|
+| SAT | 60 | Satsuma + plain Kissat | 40 | 20 | 4342.40 |
+| SAT | 60 | Satsuma + Ours mapped | 34 | 26 | 5066.69 |
+| UNSAT | 43 | Satsuma + plain Kissat | 38 | 5 | 1974.83 |
+| UNSAT | 43 | Satsuma + Ours mapped | 40 | 3 | 1601.09 |
+| ALL | 103 | Satsuma + plain Kissat | 78 | 25 | 3353.99 |
+| ALL | 103 | Satsuma + Ours mapped | 74 | 29 | 3619.89 |
+<!-- generated-par2-end -->
