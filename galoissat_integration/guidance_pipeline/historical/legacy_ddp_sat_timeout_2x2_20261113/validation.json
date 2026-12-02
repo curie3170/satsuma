@@ -1,0 +1,26 @@
+{
+  "status": "PASSED",
+  "files": {
+    "run.py": "cee451427cd76329502bc61bd175cb202dd9bf7e81b93c7e4d7ca2e00b21a575",
+    "legacy_train.py": "8421f57f864a730407f762579980de80459fe0d23dc1b036dbe40b5c63d2ad89",
+    "monitor_memory.py": "0fce177e68fae46fecaad9c4d20147d01b943ffd6b04d6855783c5dadc227113",
+    "benchmark.sbatch": "27b36ddcc40ad2af16afa8f755439d8cfbd520cb01c2a3eae8db88d6bc5613c1",
+    "cases.json": "0241c90b8aadfb48cf0365c021296dc87344a9fa33461831bdbeb9880b4de4b2",
+    "src/main.py": "cc8d08f43b826b384205fa22d2a298aae02acc72673cde0a419f096916b74930",
+    "src/model_n_sat.py": "05aed7994733a9451e5354019ad486051b59a9443749ec5542ea95479002d29b",
+    "src/n_sat.py": "1a26bc7226ac5cbac085edcfd383cdafc7692229a0aa5368b604321a26017acc",
+    "src/model_n_sat_bf16.py": "7eee8d9e58d31ae83593d220baa699e3e12acdb4af1cf4f18ee9d707a0e17b21",
+    "src/n_sat_gradaccum_multigpu.py": "23371d9b7ac5a85769db7b1a82a6afd5d52e04d901928994d4c924aba682341e",
+    "bin/write_hints": "e0f429b81b5221c34aeeb6bb60dd058794e1b7cbdf72f470ef422a1a1ed011dc",
+    "bin/mapped": "e1293a9cdd905f8cf7c45c9eff55fa3f7c30ade2ad72b74b063e30ff2cc7ff35",
+    "bin/prepare_native": "7220840bccbf82e7b892a5e92a4c5b12258587a10cf2dcf507a5d537cbc52c33",
+    "bin/legacy": "13edcb9aa5743ebbedf7557492d0e98272d7da16c0a760f52484770379ed1de0"
+  },
+  "checks": [
+    "Byte-identical original run_all source snapshot",
+    "Byte-identical original fork4.0.3 and mapping-only fork4.0.3",
+    "Unchanged native conversion previously validated against original Python conversion",
+    "Python and sbatch syntax; GPU runtime to be tested on compute nodes"
+  ],
+  "scope": "Original DDP function unmodified. Adapter forces4GPUs with original24,500MB preflight/divisor policy; same mean phase and degree normalization as current pipeline."
+}

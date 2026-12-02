@@ -1,0 +1,6 @@
+{
+  "mapped": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/kissat403_mapping_ablation50_20261111/bin/mapped",
+  "mapped_sha256": "e1293a9cdd905f8cf7c45c9eff55fa3f7c30ade2ad72b74b063e30ff2cc7ff35",
+  "plain": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/bin/plain",
+  "plain_sha256": "d4ef15b5b35cbece40d921e30654c6cfbe522f34d9442dc86d9a2bdb9a2ed600"
+}

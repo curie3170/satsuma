@@ -1,0 +1,9 @@
+{
+  "time": "2026-11-17T15:55:42.910356-08:00",
+  "cancelled_job_ids": [
+    "9118575",
+    "9118576",
+    "9118577"
+  ],
+  "reason": "User requested6 jobs of2 instances instead of3 jobs of4; preserve all records"
+}

@@ -1,0 +1,39 @@
+{
+  "repo": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase",
+  "ddp_pipeline": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114",
+  "ours_binary": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/kissat403_mapping_ablation50_20261111/bin/mapped",
+  "plain_binary": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/bin/plain",
+  "satsuma_binary": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/bin/satsuma",
+  "binary_sha256": {
+    "ours": "e1293a9cdd905f8cf7c45c9eff55fa3f7c30ade2ad72b74b063e30ff2cc7ff35",
+    "plain": "d4ef15b5b35cbece40d921e30654c6cfbe522f34d9442dc86d9a2bdb9a2ed600",
+    "satsuma": "9178008f75e38053fa1f1dd4ea559eba22e423b4289edb3b5e262c1ae58103f4"
+  },
+  "source_sha256": {
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/utils/gen_cnf_files.py": "f35d2a9e31ea191829e13394f6aa0d53c9b114e1e990cbc588f1f02c4b40faec",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/utils/gen_100_sols_multithread.py": "5027d845f8e59bafd6e1996bdad6188ed3a4f6a9b6d18cfe31e5dc79493ec0d5",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/utils/organize_cnf_files.py": "c8fa7765f79611ce900fe12ddac13da7abe79263b801bcdf4b181bb6ac03fca7",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/utils/download_sat.py": "f6e53cbc5578e8bc9bf642cd85f447e25226e4dd20f28044e8fb2ea8fd511233",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/utils/parse_pt.py": "7ac4eeb2ad1e26db214b3116e3533488fa33f0b5f5ca1e397f46320fb5c758e8",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/utils/reverse_assignment.py": "f717852e270c1a5820b440da443af6c32cb30b2492d62b9a979923bb48068ea5",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/utils/generate_saliency_phase_decision_files.py": "125db0caef5727a0cc5a0dace3e158aab9b4c54f33700a22a4de38108913d56d",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/utils/download_unsat.py": "bc2a969511e9210ddf408170f5a0d226b888e272a77cfbaca5159eeaa4a8d41d",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/utils/gen_100_sols.py": "3d13b84e916b6161cf6b8df9469e22dbfdadfc4cd6ff6dda7783c12e40a36f50",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/utils/to_3SAT.py": "331126a916597608ad75bb2dded2050cdd26cbbcbcc94e161778d5d3ebab4888",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/utils/generate_saliency_phase_decision_files_normed.py": "282dc3f6cb2f50c89d1109c89c1d5d0ae734166dd0954c7860dda52910a22fe9",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/generate_phase_decision/generate_phase_decision.py": "a69709dcd12b7ed149c0b098a68327f7bb0b7469d285e30ec6733be88133e031",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/src/n_sat_gradaccum_multigpu.py": "23371d9b7ac5a85769db7b1a82a6afd5d52e04d901928994d4c924aba682341e",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/src/main.py": "cc8d08f43b826b384205fa22d2a298aae02acc72673cde0a419f096916b74930",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/src/model_n_sat_bf16.py": "7eee8d9e58d31ae83593d220baa699e3e12acdb4af1cf4f18ee9d707a0e17b21",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/src/n_sat.py": "1a26bc7226ac5cbac085edcfd383cdafc7692229a0aa5368b604321a26017acc",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/remote_code/src/model_n_sat.py": "05aed7994733a9451e5354019ad486051b59a9443749ec5542ea95479002d29b",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/remote_python_ddp4_gb200mem_20261114/force_ddp4.py": "9de03a2f4c78c023ba70c7d895070e6e382892c4fcb7f6fe006c30a55afcfe5d"
+  },
+  "official_run_base": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2025_2026_pilot_20261109/competition2026/anders/satsuma-iter-kissat/src/run_base.sh",
+  "official_run_base_sha256": "53faad9fbdf653df88ba58d36625553fe042936bc9eabcd1b62a99f90712d4da",
+  "backend_version": "4.0.3",
+  "official_backend_version": "4.0.4",
+  "satsuma_mode": "fix iterative fixing; matching official run_base options; Cliquer included",
+  "timing": "solver-only primary; all individual guidance and Satsuma stages stored separately",
+  "notes": "Satsuma residual -> original Python/DDP4 mean phase + degree-normalized VSIDS -> mapped403; same residual for plain403 baseline. Existing stages reused when hashes match."
+}

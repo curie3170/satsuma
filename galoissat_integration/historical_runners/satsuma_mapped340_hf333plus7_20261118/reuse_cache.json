@@ -1,0 +1,163 @@
+[
+  {
+    "case_id": "117b99ffa16d21cb4ccb1c66829b0c7e-adv_gc_n50_k14_UNSAT_s42.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_official_timeout81_ddp_20261117/results/117b99ffa16d21cb4ccb1c66829b0c7e-adv_gc_n50_k14_UNSAT_s42.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "231f3a169120d3cda9f8feea88a20d85-xorshift_r14_42.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_official_timeout81_ddp_20261117/results/231f3a169120d3cda9f8feea88a20d85-xorshift_r14_42.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "2ae678a4f0b8097615160a440efbe08e-as-p111-l36-o3-rot-II-5680-i.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/2ae678a4f0b8097615160a440efbe08e-as-p111-l36-o3-rot-II-5680-i.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "2b8cac8e1f5cad04696004e7fbf5cf2e-ntil-90d-34.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/2b8cac8e1f5cad04696004e7fbf5cf2e-ntil-90d-34.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "2ca47af4ab7a817725138b8b66e9af7f-st_540_25_12_12_9.af.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_official_timeout81_ddp_20261117/results/2ca47af4ab7a817725138b8b66e9af7f-st_540_25_12_12_9.af.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "31fa00368fc99b15c33c04eb6b257deb-cabp-P-can__445.mtx.rnd-k96.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/31fa00368fc99b15c33c04eb6b257deb-cabp-P-can__445.mtx.rnd-k96.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "3b560b9eafce79a4ac3c1062a9e72028-cabp-X-can__715.mtx.rnd-k108.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/3b560b9eafce79a4ac3c1062a9e72028-cabp-X-can__715.mtx.rnd-k108.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "4989239fbeb6eb40fc0b664d9ba92636-asconhashv12_opt64_H7_M2-K1zfAs8_m0_3_U5.c",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/4989239fbeb6eb40fc0b664d9ba92636-asconhashv12_opt64_H7_M2-K1zfAs8_m0_3_U5.c",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "4e64ffc14db014d5591f40865376c32a-satcoin-genesis-UNSAT-7200",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/4e64ffc14db014d5591f40865376c32a-satcoin-genesis-UNSAT-7200",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "5ab5ac8d66c7e375037f12a536baf721-sbdp4_136_2.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/5ab5ac8d66c7e375037f12a536baf721-sbdp4_136_2.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "5d02aa18eac7304c705577f1cce07784-as-p41-l15-o10-567.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/5d02aa18eac7304c705577f1cce07784-as-p41-l15-o10-567.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "5ee05ef0bcb42cb12bd698978c05178c-mp1-bsat201-707",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/5ee05ef0bcb42cb12bd698978c05178c-mp1-bsat201-707",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "667341ee8c1dea3db613db317e2b2c33-lightsout_sat_23_unbounded_totalizer_corner_0_unsat.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/667341ee8c1dea3db613db317e2b2c33-lightsout_sat_23_unbounded_totalizer_corner_0_unsat.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "776ff89b72b0f6290d69af6f95e13182-as-p43-l16-o9-567.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/776ff89b72b0f6290d69af6f95e13182-as-p43-l16-o9-567.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "8d0d8518a438d93428257d9a38863c3c-as-p31-l12-o9-56.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/8d0d8518a438d93428257d9a38863c3c-as-p31-l12-o9-56.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "9541d12f3e3d9201085c13f25145d2f7-cabp-V-nos6.mtx.rnd-k275.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/9541d12f3e3d9201085c13f25145d2f7-cabp-V-nos6.mtx.rnd-k275.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "a08c17f9a3888841cf7bbc75a807ff7e-xorshift_r14_110.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_official_timeout81_ddp_20261117/results/a08c17f9a3888841cf7bbc75a807ff7e-xorshift_r14_110.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "a110c13186ef5785df8da4bfa2ce9a6d-xorshift_r14_7.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_official_timeout81_ddp_20261117/results/a110c13186ef5785df8da4bfa2ce9a6d-xorshift_r14_7.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "a957fdb07df865bb4fd24a00ceb49fdb-T90.2.0",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/a957fdb07df865bb4fd24a00ceb49fdb-T90.2.0",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "ab2ab3a0651f0f35ba319ad976b1b6fd-1.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_official_timeout81_ddp_20261117/results/ab2ab3a0651f0f35ba319ad976b1b6fd-1.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "c62a1855a4db8ae0b4bd625455332a4c-1x1x14_1x2x9_pair_2_2_0_3_2_1.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/c62a1855a4db8ae0b4bd625455332a4c-1x1x14_1x2x9_pair_2_2_0_3_2_1.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "fbbfbee9e6cba8bca18fbcfc23dcfcb6-adv_gc_n100_k11_UNSAT_s42.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/fbbfbee9e6cba8bca18fbcfc23dcfcb6-adv_gc_n100_k11_UNSAT_s42.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "ff706804d01ac07e8b8502de6331f2de-adv_gc_n200_k15_UNSAT_s42.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_official_timeout81_ddp_20261117/results/ff706804d01ac07e8b8502de6331f2de-adv_gc_n200_k15_UNSAT_s42.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  }
+]

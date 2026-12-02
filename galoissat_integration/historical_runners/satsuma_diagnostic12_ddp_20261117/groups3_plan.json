@@ -1,0 +1,62 @@
+{
+  "status": "READY",
+  "walltime_hours": 6,
+  "solver_timeout_seconds": 5010,
+  "groups": [
+    {
+      "group": 1,
+      "tag": "sats-ddp-diag-g1",
+      "indices": [
+        9,
+        10,
+        0,
+        5
+      ],
+      "instances": [
+        "306a29e966fa6293d407bc7ebbc3ecb1-lattice-25.24.sanitized",
+        "5d06225b27017e9a703f10cb577cf3bf-clqcl_25_7_6.normalised",
+        "3b0eeddcabf36da8642c5774ac67680c-as-p153-l57-o0-rot-rfl-II-68-i.sanitized",
+        "1236c1406a2749b8022b5196e93de589-ntil-90d-33.sanitized"
+      ],
+      "estimated_two_solver_seconds_from_official_runtime": 9359.9,
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_diagnostic12_ddp_20261117/sats-ddp-diag-g1.sbatch"
+    },
+    {
+      "group": 2,
+      "tag": "sats-ddp-diag-g2",
+      "indices": [
+        6,
+        11,
+        1,
+        4
+      ],
+      "instances": [
+        "fbd9968f5067604694f11f14c07c5527-count_p2_M45.sanitized",
+        "44452f4bac1e77157bbc900c5cc0756d-1x1x13_1x3x6_pair_4_1_0_2_3_0.sanitized",
+        "3732b6ac50b1c3f28d72247de89b00e8-as-p123-l39-o0-rot-II-4680-i.sanitized",
+        "6e297bdb1c3f957f6333c37804805ecb-spg_200_301"
+      ],
+      "estimated_two_solver_seconds_from_official_runtime": 7041.5,
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_diagnostic12_ddp_20261117/sats-ddp-diag-g2.sbatch"
+    },
+    {
+      "group": 3,
+      "tag": "sats-ddp-diag-g3",
+      "indices": [
+        7,
+        8,
+        2,
+        3
+      ],
+      "instances": [
+        "1fb646d2657b6dd5f0106dbec9fd6c27-chnl-040x041.sanitized",
+        "12ac1c71ff0405cc150c2a2db6c4a255-exam_75_65.sanitized",
+        "ef063cf2e17dd6472f514ab549a5eed5-cabp-V-nos6.mtx.rnd-k297.sanitized",
+        "4d6bd7b2c674fb67b271127586914b74-vdw_4_8_n145.sanitized"
+      ],
+      "estimated_two_solver_seconds_from_official_runtime": 10923.36,
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_diagnostic12_ddp_20261117/sats-ddp-diag-g3.sbatch"
+    }
+  ],
+  "no_hardcoded_size_cutoff": "Use the existing actual-memory DDP pipeline for the explicitly selected diagnostic instances"
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pt
+*.cnf
+*.cnf.xz
+*.o
+*.a

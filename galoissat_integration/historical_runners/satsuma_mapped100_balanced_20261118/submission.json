@@ -1,0 +1,772 @@
+{
+  "created": "2026-11-18T15:33:32.489842-08:00",
+  "status": "SUBMITTED",
+  "total_target": 100,
+  "existing_case_count": 22,
+  "new_case_count": 78,
+  "max_concurrent_including_existing": 40,
+  "existing_snapshot": [
+    {
+      "job_id": "9148669",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-16"
+    },
+    {
+      "job_id": "9148670",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-17"
+    },
+    {
+      "job_id": "9148671",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-18"
+    },
+    {
+      "job_id": "9148672",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-19"
+    },
+    {
+      "job_id": "9148673",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-20"
+    },
+    {
+      "job_id": "9148674",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-21"
+    },
+    {
+      "job_id": "9148675",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-22"
+    },
+    {
+      "job_id": "9148676",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-23"
+    },
+    {
+      "job_id": "9148677",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-24"
+    },
+    {
+      "job_id": "9148667",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-14"
+    },
+    {
+      "job_id": "9148668",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-15"
+    },
+    {
+      "job_id": "9146391",
+      "state": "RUNNING",
+      "name": "sats-map403-02"
+    },
+    {
+      "job_id": "9146393",
+      "state": "RUNNING",
+      "name": "sats-map403-04"
+    },
+    {
+      "job_id": "9146394",
+      "state": "RUNNING",
+      "name": "sats-map403-05"
+    },
+    {
+      "job_id": "9146395",
+      "state": "RUNNING",
+      "name": "sats-map403-06"
+    },
+    {
+      "job_id": "9148280",
+      "state": "RUNNING",
+      "name": "hf-mapctrl6h-01"
+    },
+    {
+      "job_id": "9148281",
+      "state": "RUNNING",
+      "name": "hf-mapctrl6h-02"
+    },
+    {
+      "job_id": "9148282",
+      "state": "RUNNING",
+      "name": "hf-mapctrl6h-03"
+    },
+    {
+      "job_id": "9148283",
+      "state": "RUNNING",
+      "name": "hf-mapctrl6h-04"
+    },
+    {
+      "job_id": "9148284",
+      "state": "RUNNING",
+      "name": "hf-mapctrl6h-05"
+    },
+    {
+      "job_id": "9148654",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-01"
+    },
+    {
+      "job_id": "9148655",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-02"
+    },
+    {
+      "job_id": "9148656",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-03"
+    },
+    {
+      "job_id": "9148657",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-04"
+    },
+    {
+      "job_id": "9148658",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-05"
+    },
+    {
+      "job_id": "9148659",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-06"
+    },
+    {
+      "job_id": "9148660",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-07"
+    },
+    {
+      "job_id": "9148661",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-08"
+    },
+    {
+      "job_id": "9148662",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-09"
+    },
+    {
+      "job_id": "9148663",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-10"
+    },
+    {
+      "job_id": "9148664",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-11"
+    },
+    {
+      "job_id": "9148665",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-12"
+    },
+    {
+      "job_id": "9148666",
+      "state": "RUNNING",
+      "name": "hf-mapfill-ksat-mixed-13"
+    },
+    {
+      "job_id": "9146392",
+      "state": "RUNNING",
+      "name": "sats-map403-03"
+    },
+    {
+      "job_id": "9146390",
+      "state": "RUNNING",
+      "name": "sats-map403-01"
+    }
+  ],
+  "jobs": [
+    {
+      "tag": "sats-map100-01",
+      "indices": [
+        0,
+        59
+      ],
+      "case_ids": [
+        "3ed56242f55e3653dbceeb4a70221787-rbsat-v945c61409gyes9-sc2009",
+        "cc436db9fe0278663ce376e068069815-minandmaxor128"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-01.sbatch",
+      "job_id": "9154172",
+      "slot": 0,
+      "dependency_afterany": null
+    },
+    {
+      "tag": "sats-map100-02",
+      "indices": [
+        24,
+        44
+      ],
+      "case_ids": [
+        "6add7e416c1126607afeb2666af330ac-constraints_16_0.5_1.sanitized",
+        "180e6d8b61fe6bab26126b78591e324e-baseballcover11with22_and2positions"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-02.sbatch",
+      "job_id": "9154173",
+      "slot": 1,
+      "dependency_afterany": null
+    },
+    {
+      "tag": "sats-map100-03",
+      "indices": [
+        1,
+        60
+      ],
+      "case_ids": [
+        "c8cde50f32ca3f78a4c74a173c63449b-bp5_CSO.normalised",
+        "8990b3506e948e87b005d103d1ce6eb8-BubbleVsPancakeSort_8_5"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-03.sbatch",
+      "job_id": "9154175",
+      "slot": 2,
+      "dependency_afterany": null
+    },
+    {
+      "tag": "sats-map100-04",
+      "indices": [
+        25,
+        45
+      ],
+      "case_ids": [
+        "3e44926d72e94f5ceccbb69de24033b2-newpol23-4",
+        "2fcd8533eba981967292f1b6e41f7433-simon-r20-0.sanitized"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-04.sbatch",
+      "job_id": "9154176",
+      "slot": 3,
+      "dependency_afterany": null
+    },
+    {
+      "tag": "sats-map100-05",
+      "indices": [
+        2,
+        61
+      ],
+      "case_ids": [
+        "0922feab75c35d04d9b8df69013a6df0-toughsat_22bits_0",
+        "cc42cc7a8022820cbd0e98595126d07e-g2-T97.2.1"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-05.sbatch",
+      "job_id": "9154177",
+      "slot": 4,
+      "dependency_afterany": null
+    },
+    {
+      "tag": "sats-map100-06",
+      "indices": [
+        26,
+        46
+      ],
+      "case_ids": [
+        "15456f0d13b26f0b4b21525ef7d0d711-clique_n5_k10.sanitized",
+        "45a09efb026036ff4b8d19024a7563a9-fermat-931960058139995587"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-06.sbatch",
+      "job_id": "9154178",
+      "slot": 5,
+      "dependency_afterany": "9146390"
+    },
+    {
+      "tag": "sats-map100-07",
+      "indices": [
+        3,
+        62
+      ],
+      "case_ids": [
+        "4551c996fc6f5fbe62b43076abb25077-knight_18",
+        "e55a49d8065d65650f24c0f3ecef30b6-af-synthesis_stb_50_120_4_unsat"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-07.sbatch",
+      "job_id": "9154179",
+      "slot": 6,
+      "dependency_afterany": "9146391"
+    },
+    {
+      "tag": "sats-map100-08",
+      "indices": [
+        27,
+        47
+      ],
+      "case_ids": [
+        "166e1e5a9f63fcf94ddae8533fa2a090-mp1-squ_any_s09x07_c27_abix_UNS",
+        "83ced7d9ee8058c52c9a68ded7fad0a5-p160_1"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-08.sbatch",
+      "job_id": "9154180",
+      "slot": 7,
+      "dependency_afterany": "9146392"
+    },
+    {
+      "tag": "sats-map100-09",
+      "indices": [
+        4,
+        63
+      ],
+      "case_ids": [
+        "d5949f26c5c5128ef2d4ac4d3b432cc2-as-p51-l19-o8-II-568.sanitized",
+        "fbf3b9f8a03a1efedae3da04622fe96e-sqrt-mitern168"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-09.sbatch",
+      "job_id": "9154181",
+      "slot": 8,
+      "dependency_afterany": "9146393"
+    },
+    {
+      "tag": "sats-map100-10",
+      "indices": [
+        28,
+        48
+      ],
+      "case_ids": [
+        "ae48df6541d190c096b1e5ba22d1b534-korf-17",
+        "276c46723eeb15ec37be224fbbd67574-sha1__zeroOut_18__freeIn_22__seed_0"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-10.sbatch",
+      "job_id": "9154182",
+      "slot": 9,
+      "dependency_afterany": "9146394"
+    },
+    {
+      "tag": "sats-map100-11",
+      "indices": [
+        5,
+        64
+      ],
+      "case_ids": [
+        "db099269d468029b70419bf4a49e99a1-stable-400-0.1-2-9876543214002",
+        "b13ba48e09e575d6a628c02200ac23f7-adv_gc_n100_k14_UNSAT_s42.sanitized"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-11.sbatch",
+      "job_id": "9154183",
+      "slot": 10,
+      "dependency_afterany": "9146395"
+    },
+    {
+      "tag": "sats-map100-12",
+      "indices": [
+        29,
+        49
+      ],
+      "case_ids": [
+        "123c397f55eeae78c45e8d973b8e9dce-rpoc_xits_09_UNSAT",
+        "6d815089fb4095208754622b4c44a8f7-Carry_Bits_Fast_12.cnf"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-12.sbatch",
+      "job_id": "9154184",
+      "slot": 11,
+      "dependency_afterany": "9148280"
+    },
+    {
+      "tag": "sats-map100-13",
+      "indices": [
+        6,
+        65
+      ],
+      "case_ids": [
+        "09637d3bd641b4d733666a862e8918ea-mrpp_8x8_20_14",
+        "5553fec254b32349e0e48c7ee1e2d6c7-post-cbmc-aes-ee-r2"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-13.sbatch",
+      "job_id": "9154185",
+      "slot": 12,
+      "dependency_afterany": "9148281"
+    },
+    {
+      "tag": "sats-map100-14",
+      "indices": [
+        30,
+        50
+      ],
+      "case_ids": [
+        "b76b9699c2deb74dd9b4a99a05179acd-hitag2-8-60-0-0xdcdbc8bf368ee73-37",
+        "fca71c20202ef404349136c3a00465eb-em_8_4_5_fbc"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-14.sbatch",
+      "job_id": "9154186",
+      "slot": 13,
+      "dependency_afterany": "9148282"
+    },
+    {
+      "tag": "sats-map100-15",
+      "indices": [
+        7,
+        66
+      ],
+      "case_ids": [
+        "1f81f7e009f501014cb23a8c2d41836f-ACG-20-10p1",
+        "ac3e3bb744e258282990aa4307c08cb8-E00X23"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-15.sbatch",
+      "job_id": "9154187",
+      "slot": 14,
+      "dependency_afterany": "9148283"
+    },
+    {
+      "tag": "sats-map100-16",
+      "indices": [
+        31,
+        51
+      ],
+      "case_ids": [
+        "7a13ffe9546cc7dfabdedebb64700e8a-w19-20.0",
+        "44b7d2c8d08574002ac959e6d1ef30ae-1x1x14_1x2x9_pair_4_2_0_2_3_0.sanitized"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-16.sbatch",
+      "job_id": "9154188",
+      "slot": 15,
+      "dependency_afterany": "9148284"
+    },
+    {
+      "tag": "sats-map100-17",
+      "indices": [
+        8,
+        67
+      ],
+      "case_ids": [
+        "129162378e8ad29b5485a9c53feee4b7-hantzsche_wendt_unit_93",
+        "5314fd6ccb53b6f6af49a594ea68a273-oski15a01b15s_opt"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-17.sbatch",
+      "job_id": "9154189",
+      "slot": 16,
+      "dependency_afterany": "9148654"
+    },
+    {
+      "tag": "sats-map100-18",
+      "indices": [
+        32,
+        52
+      ],
+      "case_ids": [
+        "0efcbd10294eb001b16b4d126923372f-lightsout_sat_23_unbounded_direct_random50_2_unsat.sanitized",
+        "a789d0722f1aa0d44c5a38b374719c69-13.normalised"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-18.sbatch",
+      "job_id": "9154190",
+      "slot": 17,
+      "dependency_afterany": "9148655"
+    },
+    {
+      "tag": "sats-map100-19",
+      "indices": [
+        9,
+        68
+      ],
+      "case_ids": [
+        "543e67dd5abc272c37775b1b742a1d9a-qwh.60.1728.shuffled-as.sat03-1659",
+        "08cf53ca00dce11f5bfc02121c9bcd33-GreenTao_2-3-5_528"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-19.sbatch",
+      "job_id": "9154191",
+      "slot": 18,
+      "dependency_afterany": "9148656"
+    },
+    {
+      "tag": "sats-map100-20",
+      "indices": [
+        33,
+        53
+      ],
+      "case_ids": [
+        "22c8d6aa86d51e15ef5ab37479eda22b-xor_op_n40_d3",
+        "ee8c86d39745aea1c1731d4f34bcaed7-6.xz.sanitized"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-20.sbatch",
+      "job_id": "9154192",
+      "slot": 19,
+      "dependency_afterany": "9148657"
+    },
+    {
+      "tag": "sats-map100-21",
+      "indices": [
+        10,
+        69
+      ],
+      "case_ids": [
+        "9376a4be372c14aa68235831712ff3f9-cabp-X-can__715.mtx.rnd-k102.sanitized",
+        "1bb9fe12b4fb50e98903ee87a51d6472-goldb-heqc-k2mul"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-21.sbatch",
+      "job_id": "9154193",
+      "slot": 20,
+      "dependency_afterany": "9148658"
+    },
+    {
+      "tag": "sats-map100-22",
+      "indices": [
+        34,
+        54
+      ],
+      "case_ids": [
+        "a8dcaf436bda091dad9ca1ff58de7287-asconhashv12_opt64_H10_M2-BPHqhzNzqi_m5_6_U14.c",
+        "2b35377a7b95f24449a3b607b61fff05-bench_1277.smt2"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-22.sbatch",
+      "job_id": "9154195",
+      "slot": 21,
+      "dependency_afterany": "9148659"
+    },
+    {
+      "tag": "sats-map100-23",
+      "indices": [
+        11,
+        70
+      ],
+      "case_ids": [
+        "b1c44904cf06682f973b60c8282f45e8-mp1-squ_ali_s10x10_c39_bail_SAT",
+        "62060247cd0ad566a828c30571c2c774-marijn-philips"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-23.sbatch",
+      "job_id": "9154196",
+      "slot": 22,
+      "dependency_afterany": "9148660"
+    },
+    {
+      "tag": "sats-map100-24",
+      "indices": [
+        35,
+        55
+      ],
+      "case_ids": [
+        "3c4ac805726d78a869ff8116ee3533db-homer18.shuffled",
+        "e85fb114c33f450dc2622c78bc6fa019-lru_7.sanitized"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-24.sbatch",
+      "job_id": "9154197",
+      "slot": 23,
+      "dependency_afterany": "9148661"
+    },
+    {
+      "tag": "sats-map100-25",
+      "indices": [
+        12,
+        71
+      ],
+      "case_ids": [
+        "8117a2ac08e1acf52f660663efe2a5ca-170225812",
+        "d9fe50de72fb34ea94518c32d8f3077c-hitag2-7-60-0-0xe8fa35372ed37e2-80"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-25.sbatch",
+      "job_id": "9154198",
+      "slot": 24,
+      "dependency_afterany": "9148662"
+    },
+    {
+      "tag": "sats-map100-26",
+      "indices": [
+        36,
+        56
+      ],
+      "case_ids": [
+        "c7449e5bc5ef75a69f8a454c13d371de-bdoawm_28_4.sanitized",
+        "01d6fa8efd18ebfecd06af408958477b-lightsout_sat_25_unbounded_direct_planted250_4_sat.sanitized"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-26.sbatch",
+      "job_id": "9154199",
+      "slot": 25,
+      "dependency_afterany": "9148663"
+    },
+    {
+      "tag": "sats-map100-27",
+      "indices": [
+        13,
+        72
+      ],
+      "case_ids": [
+        "8390dca257561c53bf4eb6e158a2285f-mp1-klieber2017s-0490-024-t12",
+        "40ae60a61929b6bfa2ac99ab4b9a0f7e-grs-96-192"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-27.sbatch",
+      "job_id": "9154200",
+      "slot": 26,
+      "dependency_afterany": "9148664"
+    },
+    {
+      "tag": "sats-map100-28",
+      "indices": [
+        37,
+        57
+      ],
+      "case_ids": [
+        "de8c42d50f1dbf43a731f1916dc6bf01-16_16_booth_dadda_mapped_and_and_wallace_origin_bit28",
+        "7b40e39148de4d5f8d9384d6937c287e-stable-400-0.1-12-98765432140012"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-28.sbatch",
+      "job_id": "9154217",
+      "slot": 27,
+      "dependency_afterany": "9148665"
+    },
+    {
+      "tag": "sats-map100-29",
+      "indices": [
+        14,
+        73
+      ],
+      "case_ids": [
+        "c15b09b9a7ceff4d4c8fe705958f92ba-snw_16_9_preOpt_pre",
+        "dd5d530ac8bf0019412d023488b075eb-arles_thres20_p20_r4109"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-29.sbatch",
+      "job_id": "9154218",
+      "slot": 28,
+      "dependency_afterany": "9148666"
+    },
+    {
+      "tag": "sats-map100-30",
+      "indices": [
+        38,
+        58
+      ],
+      "case_ids": [
+        "12cd0c3196589ac8105653cbfe613fc6-4pipe",
+        "7d311f620f4ebc4adf8f4079899750eb-x9-11033.sat.sanitized"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-30.sbatch",
+      "job_id": "9154219",
+      "slot": 29,
+      "dependency_afterany": "9148667"
+    },
+    {
+      "tag": "sats-map100-31",
+      "indices": [
+        15,
+        74
+      ],
+      "case_ids": [
+        "81c36c1f55a6ee8e180f53f140ce05a3-01-integer-programming-20-30-40",
+        "29a27e97790bda6c34808f631dd0418e-linvrinv5.shuffled-as.sat05-564"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-31.sbatch",
+      "job_id": "9154220",
+      "slot": 30,
+      "dependency_afterany": "9148668"
+    },
+    {
+      "tag": "sats-map100-32",
+      "indices": [
+        39,
+        16
+      ],
+      "case_ids": [
+        "59b585a33d30e6b7a476ed52a3f0384d-T92.2.0",
+        "28dcc4119e1bbb5fbd3fdd8f4140f28d-lightsout_sat_25_unbounded_totalizer_planted150_3_sat.sanitized"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-32.sbatch",
+      "job_id": "9154221",
+      "slot": 31,
+      "dependency_afterany": "9148669"
+    },
+    {
+      "tag": "sats-map100-33",
+      "indices": [
+        75,
+        40
+      ],
+      "case_ids": [
+        "c261941bfec8b89d75fee1a66a839169-manthey_single-ordered-initialized-w48-b9",
+        "30e8b47741a4104c01eeea1d00bbce9e-aes_equiv_encry_3_rounds.debugged"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-33.sbatch",
+      "job_id": "9154228",
+      "slot": 32,
+      "dependency_afterany": "9148670"
+    },
+    {
+      "tag": "sats-map100-34",
+      "indices": [
+        17,
+        76
+      ],
+      "case_ids": [
+        "53d23b2b464a5c041114eb1f00cc4b81-puzzle32_sat",
+        "3005623c4df6f5056a41a26d0f173e70-DLTM_twitter634_77_13"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-34.sbatch",
+      "job_id": "9154229",
+      "slot": 33,
+      "dependency_afterany": "9148671"
+    },
+    {
+      "tag": "sats-map100-35",
+      "indices": [
+        41,
+        18
+      ],
+      "case_ids": [
+        "1a3bef9e03bab1ed4e9e34506d72a451-le450_25b.col.25",
+        "0c9da400944b002f90fd385d4fdab385-DivS_568_11.cnf.sanitized"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-35.sbatch",
+      "job_id": "9154230",
+      "slot": 34,
+      "dependency_afterany": "9148672"
+    },
+    {
+      "tag": "sats-map100-36",
+      "indices": [
+        77,
+        42
+      ],
+      "case_ids": [
+        "0be1e12a8e7282d1a4e389bb90f6dbc7-or_randxor_k3_n600_m600",
+        "d0b5d1dc96a5bf33d2c65106c3b179a8-connm-ue-csp-sat-n600-d0.04-s1793042357.used-as.sat04-975"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-36.sbatch",
+      "job_id": "9154231",
+      "slot": 35,
+      "dependency_afterany": "9148673"
+    },
+    {
+      "tag": "sats-map100-37",
+      "indices": [
+        19,
+        43
+      ],
+      "case_ids": [
+        "5cae5c0629ce1c724746af890410cfc1-jkkk-one-one-11-38-sat",
+        "27495ba0093076d2e39a9b218e521ee2-sbdp4_61_2.sanitized"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-37.sbatch",
+      "job_id": "9154232",
+      "slot": 36,
+      "dependency_afterany": "9148674"
+    },
+    {
+      "tag": "sats-map100-38",
+      "indices": [
+        20,
+        21
+      ],
+      "case_ids": [
+        "ee44c3f464238366729bf2cb16eb412a-n384p5q2_vh.af_138.sanitized",
+        "2b7e863462991fd008f9898eca63ebf4-SC23_Timetable_C_481_E_50_Cl_32_D_6_T_50"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-38.sbatch",
+      "job_id": "9154233",
+      "slot": 37,
+      "dependency_afterany": "9148675"
+    },
+    {
+      "tag": "sats-map100-39",
+      "indices": [
+        22,
+        23
+      ],
+      "case_ids": [
+        "5ce7d137442bd97a321a883c425e4634-56-126575",
+        "fd1e0ce3662b9b25d23eb01c6e53a425-ntil-90d-42.sanitized"
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/sats-map100-39.sbatch",
+      "job_id": "9154234",
+      "slot": 38,
+      "dependency_afterany": "9148676"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "created": "2026-11-13T08:02:38.688026",
+  "selected_count": 7,
+  "selection": "Diagnostic: baseline Kissat4.0.3 solved SAT, optimized4GPU mapped Ours TIMEOUT; selection is outcome-based, not a benchmark sample",
+  "factorial": [
+    "current_legacy",
+    "current_mapped_existing",
+    "legacy_ddp_legacy",
+    "legacy_ddp_mapped"
+  ],
+  "gpu_path": "Original run_all src/n_sat_gradaccum_multigpu.py unmodified; forced launch_distributed(world_size=4)",
+  "legacy_gpu_memory_mb": 24500,
+  "batch": "Original main.py preflight and divisor policy, per-GPU target750; original DDP accumulation3000/(batch*4)",
+  "epochs": 10,
+  "seed": "42+rank in original DDP source",
+  "temperature": 1,
+  "lr": 0.5,
+  "hints": "Mean phase + original-CNF degree-normalized VSIDS top50; same exported format as current path",
+  "current_hints_reused": true,
+  "solver_versions": "Both4.0.3; byte-exact original fork and mapping-only fork",
+  "solver_limit_seconds": 5000,
+  "solver_threads": 1,
+  "solver_cpu_affinity": "One assigned Neoverse-V2 core",
+  "guidance_gpus": 4,
+  "host_memory": "--mem=0",
+  "nice": 0,
+  "missing_current_legacy_tasks": [
+    3,
+    4,
+    5,
+    6
+  ],
+  "timing_note": "Original DDP prints load/training/save timings; full generator wall is also saved. Original DDP spawn imports are included in its load timer, unlike optimized rank-local load timer; do not compare setup times as identically scoped."
+}

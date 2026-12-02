@@ -1,0 +1,21 @@
+{
+  "job_id": "8989351",
+  "dependency": "afterany:8987800:8987801:8987802",
+  "table": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/comparison_table.txt",
+  "command": [
+    "sbatch",
+    "--parsable",
+    "--account=nvr_asicvlsi_misc",
+    "--partition=cpu",
+    "--qos=cpu-short",
+    "--cpus-per-task=1",
+    "--mem=4G",
+    "--time=00:10:00",
+    "--nice=0",
+    "--job-name=sc-ddp7-report",
+    "--dependency=afterany:8987800:8987801:8987802",
+    "--output=/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/logs/final-report-%j.out",
+    "--error=/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/logs/final-report-%j.err",
+    "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/report.sbatch"
+  ]
+}

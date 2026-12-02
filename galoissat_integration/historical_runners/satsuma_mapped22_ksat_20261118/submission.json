@@ -1,0 +1,79 @@
+{
+  "created": "2026-11-18T11:11:42.032790-08:00",
+  "status": "SUBMITTED",
+  "count": 22,
+  "guided": 17,
+  "terminal": 5,
+  "jobs": [
+    {
+      "tag": "sats-map403-01",
+      "indices": [
+        18,
+        3,
+        10
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped22_ksat_20261118/sats-map403-01.sbatch",
+      "worst_case_solver_calls": 4,
+      "job_id": "9146390"
+    },
+    {
+      "tag": "sats-map403-02",
+      "indices": [
+        19,
+        16,
+        0,
+        6
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped22_ksat_20261118/sats-map403-02.sbatch",
+      "worst_case_solver_calls": 4,
+      "job_id": "9146391"
+    },
+    {
+      "tag": "sats-map403-03",
+      "indices": [
+        20,
+        15,
+        1,
+        7
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped22_ksat_20261118/sats-map403-03.sbatch",
+      "worst_case_solver_calls": 4,
+      "job_id": "9146392"
+    },
+    {
+      "tag": "sats-map403-04",
+      "indices": [
+        12,
+        11,
+        2,
+        9
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped22_ksat_20261118/sats-map403-04.sbatch",
+      "worst_case_solver_calls": 4,
+      "job_id": "9146393"
+    },
+    {
+      "tag": "sats-map403-05",
+      "indices": [
+        13,
+        17,
+        4,
+        8
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped22_ksat_20261118/sats-map403-05.sbatch",
+      "worst_case_solver_calls": 4,
+      "job_id": "9146394"
+    },
+    {
+      "tag": "sats-map403-06",
+      "indices": [
+        14,
+        21,
+        5
+      ],
+      "script": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped22_ksat_20261118/sats-map403-06.sbatch",
+      "worst_case_solver_calls": 3,
+      "job_id": "9146395"
+    }
+  ]
+}

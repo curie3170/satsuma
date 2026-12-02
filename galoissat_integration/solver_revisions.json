@@ -1,0 +1,7 @@
+{
+  "kissat_original_fork": "3078e1033247dd62b7f3baeb49c3e510ca3bafb1",
+  "kissat_mapped": "f355f002531e71cc5e9f52bda099b797802a00d8",
+  "cadical_original_fork": "9eb97cddaed69c30e7d29bb90bbb04dbfef4c373",
+  "cadical_target_best_mapped": "3e319ef8e9ec1afbe1d860bdba6439e4d882eeb9",
+  "notes": "Historical results retain their exact experiment versions. Updating submodules does not retroactively change or rerun any measurement."
+}

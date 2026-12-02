@@ -1,0 +1,79 @@
+[
+  {
+    "case_id": "c8cde50f32ca3f78a4c74a173c63449b-bp5_CSO.normalised",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/c8cde50f32ca3f78a4c74a173c63449b-bp5_CSO.normalised",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "4551c996fc6f5fbe62b43076abb25077-knight_18",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/4551c996fc6f5fbe62b43076abb25077-knight_18",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "129162378e8ad29b5485a9c53feee4b7-hantzsche_wendt_unit_93",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/129162378e8ad29b5485a9c53feee4b7-hantzsche_wendt_unit_93",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "28dcc4119e1bbb5fbd3fdd8f4140f28d-lightsout_sat_25_unbounded_totalizer_planted150_3_sat.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/28dcc4119e1bbb5fbd3fdd8f4140f28d-lightsout_sat_25_unbounded_totalizer_planted150_3_sat.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "6add7e416c1126607afeb2666af330ac-constraints_16_0.5_1.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/6add7e416c1126607afeb2666af330ac-constraints_16_0.5_1.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "3e44926d72e94f5ceccbb69de24033b2-newpol23-4",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/3e44926d72e94f5ceccbb69de24033b2-newpol23-4",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "166e1e5a9f63fcf94ddae8533fa2a090-mp1-squ_any_s09x07_c27_abix_UNS",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/166e1e5a9f63fcf94ddae8533fa2a090-mp1-squ_any_s09x07_c27_abix_UNS",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "b76b9699c2deb74dd9b4a99a05179acd-hitag2-8-60-0-0xdcdbc8bf368ee73-37",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/b76b9699c2deb74dd9b4a99a05179acd-hitag2-8-60-0-0xdcdbc8bf368ee73-37",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "0efcbd10294eb001b16b4d126923372f-lightsout_sat_23_unbounded_direct_random50_2_unsat.sanitized",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/0efcbd10294eb001b16b4d126923372f-lightsout_sat_23_unbounded_direct_random50_2_unsat.sanitized",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "8990b3506e948e87b005d103d1ce6eb8-BubbleVsPancakeSort_8_5",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/8990b3506e948e87b005d103d1ce6eb8-BubbleVsPancakeSort_8_5",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  },
+  {
+    "case_id": "c261941bfec8b89d75fee1a66a839169-manthey_single-ordered-initialized-w48-b9",
+    "source_directory": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_additional28_ddp_20261117/results/c261941bfec8b89d75fee1a66a839169-manthey_single-ordered-initialized-w48-b9",
+    "preprocessing": true,
+    "guidance": true,
+    "baseline": true
+  }
+]

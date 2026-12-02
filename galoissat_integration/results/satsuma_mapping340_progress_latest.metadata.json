@@ -1,0 +1,13 @@
+{
+  "snapshot": "2026-11-19T06:08:10.560311-08:00",
+  "methods": {
+    "kissat": "Plain Kissat 4.0.3 on original CNF, without Satsuma or guidance",
+    "satsuma": "Satsuma preprocessing followed by plain Kissat 4.0.3 on the residual k-CNF",
+    "satsuma_ours_phase_vsids_norm_unmapped": "Satsuma residual CNF, residual-derived phase + normalized VSIDS guidance, original direct-index injection",
+    "satsuma_ours_phase_vsids_norm_mapped": "Satsuma residual CNF, residual-derived phase + normalized VSIDS guidance, corrected variable mapping"
+  },
+  "timing": "Seconds; solver wall time only. Excludes Satsuma preprocessing and GPU guidance generation.",
+  "missing_results": "Empty cells mean unavailable results, not timeouts.",
+  "guided_false": "Satsuma preprocessing already resolved the instance; downstream solver confirms the terminal residual, without GPU guidance.",
+  "kissat_missing": []
+}

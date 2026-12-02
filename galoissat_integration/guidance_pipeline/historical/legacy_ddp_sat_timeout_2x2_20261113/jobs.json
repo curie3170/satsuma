@@ -1,0 +1,76 @@
+{
+  "generate": {
+    "job_id": "8987799",
+    "array": "0-6%7",
+    "dependency": null,
+    "nice": 0,
+    "time": "2026-11-13T08:04:09.061080",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--nice=0",
+      "--job-name=sc-ddp-generate",
+      "--array=0-6%7",
+      "--output=/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/logs/generate-%A_%a.out",
+      "--error=/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/logs/generate-%A_%a.err",
+      "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/benchmark.sbatch",
+      "generate"
+    ]
+  },
+  "legacy_ddp_legacy": {
+    "job_id": "8987800",
+    "array": "0-6%7",
+    "dependency": "aftercorr:8987799",
+    "nice": 0,
+    "time": "2026-11-13T08:04:09.095336",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--nice=0",
+      "--job-name=sc-ddp-legacy_ddp_legacy",
+      "--array=0-6%7",
+      "--output=/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/logs/legacy_ddp_legacy-%A_%a.out",
+      "--error=/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/logs/legacy_ddp_legacy-%A_%a.err",
+      "--dependency=aftercorr:8987799",
+      "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/benchmark.sbatch",
+      "legacy_ddp_legacy"
+    ]
+  },
+  "legacy_ddp_mapped": {
+    "job_id": "8987801",
+    "array": "0-6%7",
+    "dependency": "aftercorr:8987799",
+    "nice": 0,
+    "time": "2026-11-13T08:04:09.130492",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--nice=0",
+      "--job-name=sc-ddp-legacy_ddp_mapped",
+      "--array=0-6%7",
+      "--output=/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/logs/legacy_ddp_mapped-%A_%a.out",
+      "--error=/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/logs/legacy_ddp_mapped-%A_%a.err",
+      "--dependency=aftercorr:8987799",
+      "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/benchmark.sbatch",
+      "legacy_ddp_mapped"
+    ]
+  },
+  "current_legacy": {
+    "job_id": "8987802",
+    "array": "3-6%4",
+    "dependency": null,
+    "nice": 0,
+    "time": "2026-11-13T08:04:09.202268",
+    "command": [
+      "sbatch",
+      "--parsable",
+      "--nice=0",
+      "--job-name=sc-ddp-current_legacy",
+      "--array=3-6%4",
+      "--output=/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/logs/current_legacy-%A_%a.out",
+      "--error=/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/logs/current_legacy-%A_%a.err",
+      "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/legacy_ddp_sat_timeout_2x2_20261113/benchmark.sbatch",
+      "current_legacy"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASSED",
+  "checks": [
+    "78 inputs exist",
+    "Satsuma+plain403+mapped403 SAT smoke and original-CNF witness checks",
+    "dry-run mapped403 mean and degree norm",
+    "39 bash syntax checks",
+    "walltime checkpoint",
+    "source/binary hashes verified during preparation"
+  ]
+}

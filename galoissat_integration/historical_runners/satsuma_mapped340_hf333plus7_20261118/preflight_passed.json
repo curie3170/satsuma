@@ -1,0 +1,16 @@
+{
+  "status": "PASSED",
+  "checks": [
+    "Runner byte-identical to previously smoke-tested100 expansion",
+    "All configuration/source/binary hashes unchanged and verified during prepare",
+    "240 original CNFs exist",
+    "120 scripts syntax checked",
+    "240 unique new cases, no overlap with existing100",
+    "HF333 fully covered plus7existingextra",
+    "Mapped403/mean/degree-norm dry-run",
+    "Same Satsuma residual for guidance and solvers",
+    "Existing resumable6h checkpoint/requeue unchanged"
+  ],
+  "runner_sha256": "34c69076eb85e4d65b24e26b4c1dd741ca5458aaeab0dbf8661e1ce3a2bd30b6",
+  "reference_preflight": "/lustre/fsw/portfolios/nvr/users/curiek/GaloisSAT_phase/results_sc2026_50sat50unsat_20261109/gpu4_fast_20261111/satsuma_mapped100_balanced_20261118/preflight_passed.json"
+}

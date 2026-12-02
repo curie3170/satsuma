@@ -1,0 +1,252 @@
+{
+  "time": "2026-11-13T10:03:35.626284",
+  "fixtures": {
+    "original_tumble1": {
+      "vars": 3,
+      "external_max": 3,
+      "parsed_phase_entries": 3,
+      "import_export_mismatches": 0,
+      "phase_target_mismatches": 2,
+      "phase_best_mismatches": 2,
+      "saved_changes": 0,
+      "score_mismatches": 2,
+      "root_forced_variables": 0,
+      "top_count": 1
+    },
+    "mapped_tumble1": {
+      "vars": 3,
+      "external_max": 3,
+      "parsed_phase_entries": 3,
+      "import_export_mismatches": 0,
+      "phase_target_mismatches": 0,
+      "phase_best_mismatches": 0,
+      "saved_changes": 0,
+      "score_mismatches": 0,
+      "root_forced_variables": 0,
+      "top_count": 1
+    },
+    "original_tumble0": {
+      "vars": 3,
+      "external_max": 3,
+      "parsed_phase_entries": 3,
+      "import_export_mismatches": 0,
+      "phase_target_mismatches": 0,
+      "phase_best_mismatches": 0,
+      "saved_changes": 0,
+      "score_mismatches": 0,
+      "root_forced_variables": 0,
+      "top_count": 1
+    },
+    "mapped_tumble0": {
+      "vars": 3,
+      "external_max": 3,
+      "parsed_phase_entries": 3,
+      "import_export_mismatches": 0,
+      "phase_target_mismatches": 0,
+      "phase_best_mismatches": 0,
+      "saved_changes": 0,
+      "score_mismatches": 0,
+      "root_forced_variables": 0,
+      "top_count": 1
+    }
+  },
+  "cases": [
+    {
+      "case_index": 24,
+      "case": "44452f4bac1e77157bbc900c5cc0756d-1x1x13_1x3x6_pair_4_1_0_2_3_0.sanitized",
+      "original": {
+        "vars": 6912,
+        "external_max": 9612,
+        "parsed_phase_entries": 9612,
+        "import_export_mismatches": 0,
+        "phase_target_mismatches": 1434,
+        "phase_best_mismatches": 1434,
+        "saved_changes": 0,
+        "score_mismatches": 100,
+        "root_forced_variables": 329,
+        "top_count": 50
+      },
+      "mapped": {
+        "vars": 6912,
+        "external_max": 9612,
+        "parsed_phase_entries": 9612,
+        "import_export_mismatches": 0,
+        "phase_target_mismatches": 0,
+        "phase_best_mismatches": 0,
+        "saved_changes": 0,
+        "score_mismatches": 0,
+        "root_forced_variables": 329,
+        "top_count": 50
+      }
+    },
+    {
+      "case_index": 36,
+      "case": "d8225a58e2ca7c2fb93c533f406c02d5-abw-K-dwt__234.mtx-w50",
+      "original": {
+        "vars": 52884,
+        "external_max": 56511,
+        "parsed_phase_entries": 56511,
+        "import_export_mismatches": 0,
+        "phase_target_mismatches": 18003,
+        "phase_best_mismatches": 18003,
+        "saved_changes": 0,
+        "score_mismatches": 100,
+        "root_forced_variables": 15558,
+        "top_count": 50
+      },
+      "mapped": {
+        "vars": 52884,
+        "external_max": 56511,
+        "parsed_phase_entries": 56511,
+        "import_export_mismatches": 0,
+        "phase_target_mismatches": 0,
+        "phase_best_mismatches": 0,
+        "saved_changes": 0,
+        "score_mismatches": 0,
+        "root_forced_variables": 15558,
+        "top_count": 50
+      }
+    },
+    {
+      "case_index": 38,
+      "case": "5fb5e437292532efe687ac6f74a9cb76-SDP_126_17_1585.sanitized",
+      "original": {
+        "vars": 84207,
+        "external_max": 84270,
+        "parsed_phase_entries": 84270,
+        "import_export_mismatches": 0,
+        "phase_target_mismatches": 17611,
+        "phase_best_mismatches": 17611,
+        "saved_changes": 0,
+        "score_mismatches": 88,
+        "root_forced_variables": 583,
+        "top_count": 50
+      },
+      "mapped": {
+        "vars": 84207,
+        "external_max": 84270,
+        "parsed_phase_entries": 84270,
+        "import_export_mismatches": 0,
+        "phase_target_mismatches": 0,
+        "phase_best_mismatches": 0,
+        "saved_changes": 0,
+        "score_mismatches": 0,
+        "root_forced_variables": 583,
+        "top_count": 50
+      }
+    },
+    {
+      "case_index": 52,
+      "case": "f604f43d1f5525f3dab4090190adbc66-1x1x14_1x2x9_pair_2_4_0_3_3_0.sanitized",
+      "original": {
+        "vars": 7888,
+        "external_max": 11020,
+        "parsed_phase_entries": 11020,
+        "import_export_mismatches": 0,
+        "phase_target_mismatches": 1546,
+        "phase_best_mismatches": 1546,
+        "saved_changes": 0,
+        "score_mismatches": 100,
+        "root_forced_variables": 353,
+        "top_count": 50
+      },
+      "mapped": {
+        "vars": 7888,
+        "external_max": 11020,
+        "parsed_phase_entries": 11020,
+        "import_export_mismatches": 0,
+        "phase_target_mismatches": 0,
+        "phase_best_mismatches": 0,
+        "saved_changes": 0,
+        "score_mismatches": 0,
+        "root_forced_variables": 353,
+        "top_count": 50
+      }
+    },
+    {
+      "case_index": 124,
+      "case": "67133027ab55906e3b757148ca7011dd-snw_16_9_Encpre",
+      "original": {
+        "vars": 72327,
+        "external_max": 72327,
+        "parsed_phase_entries": 72327,
+        "import_export_mismatches": 0,
+        "phase_target_mismatches": 0,
+        "phase_best_mismatches": 0,
+        "saved_changes": 0,
+        "score_mismatches": 0,
+        "root_forced_variables": 0,
+        "top_count": 50
+      },
+      "mapped": {
+        "vars": 72327,
+        "external_max": 72327,
+        "parsed_phase_entries": 72327,
+        "import_export_mismatches": 0,
+        "phase_target_mismatches": 0,
+        "phase_best_mismatches": 0,
+        "saved_changes": 0,
+        "score_mismatches": 0,
+        "root_forced_variables": 0,
+        "top_count": 50
+      }
+    },
+    {
+      "case_index": 130,
+      "case": "61fee64c8fc7f05b97a2bc14c0c2bf41-par32-4-c.shuffled",
+      "original": {
+        "vars": 1333,
+        "external_max": 1333,
+        "parsed_phase_entries": 1333,
+        "import_export_mismatches": 0,
+        "phase_target_mismatches": 650,
+        "phase_best_mismatches": 650,
+        "saved_changes": 0,
+        "score_mismatches": 94,
+        "root_forced_variables": 0,
+        "top_count": 50
+      },
+      "mapped": {
+        "vars": 1333,
+        "external_max": 1333,
+        "parsed_phase_entries": 1333,
+        "import_export_mismatches": 0,
+        "phase_target_mismatches": 0,
+        "phase_best_mismatches": 0,
+        "saved_changes": 0,
+        "score_mismatches": 0,
+        "root_forced_variables": 0,
+        "top_count": 50
+      }
+    },
+    {
+      "case_index": 132,
+      "case": "09e0775d2b51c49ec1ec4d214ee7c8c8-ntil-90d-37.sanitized",
+      "original": {
+        "vars": 342,
+        "external_max": 342,
+        "parsed_phase_entries": 342,
+        "import_export_mismatches": 0,
+        "phase_target_mismatches": 0,
+        "phase_best_mismatches": 0,
+        "saved_changes": 0,
+        "score_mismatches": 80,
+        "root_forced_variables": 0,
+        "top_count": 50
+      },
+      "mapped": {
+        "vars": 342,
+        "external_max": 342,
+        "parsed_phase_entries": 342,
+        "import_export_mismatches": 0,
+        "phase_target_mismatches": 0,
+        "phase_best_mismatches": 0,
+        "saved_changes": 0,
+        "score_mismatches": 0,
+        "root_forced_variables": 0,
+        "top_count": 50
+      }
+    }
+  ],
+  "interpretation": "Mismatch means deviation from external-DIMACS-variable hint intent, not incorrect SAT solving. Original and mapped production files and binaries untouched. Audit stops immediately after actual phase/VSIDS hooks, before preprocessing."
+}
